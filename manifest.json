@@ -1,0 +1,27 @@
+{
+  "name": "クールダウン｜落ち着くための呼吸とタイマー",
+  "short_name": "クールダウン",
+  "description": "いらいらしたとき、緊張したとき、気持ちを切りかえたいときに。まるに合わせる呼吸、指でなぞる呼吸、力をぬく体のうんどう、きらきらが沈むのを見るびん、5つさがしから選べます。前と後の気持ちの大きさをくらべて、自分に合う方法がわかります。もどる約",
+  "id": "/cool-down/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
